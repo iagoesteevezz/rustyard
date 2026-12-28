@@ -704,11 +704,18 @@ aliases = ["sway"]
 commands = ["i3"]
 
 [[incumbent]]
+id = "powertoys"
+name = "PowerToys"
+maker = "Microsoft"
+aliases = ["Microsoft PowerToys"]
+apps = ["PowerToys", "PowerToys (Preview)"]
+os = ["windows"]
+
+[[incumbent]]
 id = "fancyzones"
 name = "FancyZones"
 maker = "Microsoft"
-aliases = ["PowerToys"]
-apps = ["PowerToys", "PowerToys (Preview)"]
+os = ["windows"]
 
 [[incumbent]]
 id = "lazydocker"
