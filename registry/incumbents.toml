@@ -2668,3 +2668,11 @@ name = "D2"
 maker = "Terrastruct"
 aliases = ["d2lang"]
 commands = ["d2"]
+
+[[incumbent]]
+id = "pc-manager"
+name = "PC Manager"
+maker = "Microsoft"
+aliases = ["Microsoft PC Manager"]
+apps = ["PC Manager", "Microsoft PC Manager"]
+os = ["windows"]
