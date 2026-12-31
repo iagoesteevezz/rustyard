@@ -1868,6 +1868,13 @@ apps = ["MacWhisper"]
 os = ["macos"]
 
 [[incumbent]]
+id = "imazing"
+name = "iMazing"
+maker = "DigiDNA"
+apps = ["iMazing"]
+os = ["windows", "macos"]
+
+[[incumbent]]
 id = "quicken"
 name = "Quicken"
 aliases = ["Quicken Classic"]
